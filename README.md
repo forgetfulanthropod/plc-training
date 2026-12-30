@@ -2,6 +2,8 @@
 
 **Live app: https://forgetfulanthropod.github.io/plc-training/**
 
+The same static files also publish on Grok Build. Asset links stay relative (`css/style.css`, `js/app.js`, `og.jpg`) so the GitHub Pages project path `/plc-training/` and a root host both work.
+
 A browser-based PLC training IDE. Organise a project the way a Logix-style controller does, write ladder logic, download it to a simulated controller, go online to watch it drive a virtual conveyor factory, and use the usual tools: force, toggle, trend, cross reference and compare. Everything runs client-side as static files, with no install and no backend.
 
 ![IDE with the demo project running](docs/screenshot.png)
